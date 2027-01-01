@@ -2,3 +2,4 @@ node_modules/
 .DS_Store
 docs/motion/clipes/
 docs/motion/frames/
+carrosseis/*/export-assets.js
