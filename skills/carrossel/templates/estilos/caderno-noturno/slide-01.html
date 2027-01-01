@@ -1,0 +1,41 @@
+<!doctype html>
+<!-- Estilo caderno-noturno, CAPA. Regras em references/estilos/caderno-noturno.md.
+     Os recortes em SVG são provisórios: troque por <img class="recorte"> com imagens próprias ou licenciadas. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;1,400&family=Waiting+for+the+Sunrise&display=block">
+<style>
+:root{--fundo:#16263B; --claro:#F8F9FA; --margem:108px}
+*{box-sizing:border-box}
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{position:relative;background:var(--fundo);color:var(--claro);font-family:Inter,sans-serif;font-size:34px;line-height:1.4}
+/* Fundo: o MESMO em todos os slides. Com foto própria, apague o <svg class="agua"> e use .foto. */
+.agua,.foto,.veu{position:absolute;inset:0;width:1080px;height:1350px}
+.foto{object-fit:cover}
+.veu{background:linear-gradient(#16263b66,#16263b22 50%,#0b162699)}
+.mao{font-family:'Waiting for the Sunrise',cursive;font-size:56px;line-height:1.2;-webkit-text-stroke:.6px}
+.nota{font-style:italic;font-size:24px}
+.abs{position:absolute}
+.risco{position:relative;display:inline-block}
+.risco svg{position:absolute;left:-2%;top:88%;width:106%;height:22px;fill:none;stroke:var(--claro);stroke-width:2.5;stroke-linecap:round;overflow:visible}
+/* Recortes: sempre preto e branco. */
+.recorte{position:absolute;filter:grayscale(1) contrast(1.15)}
+</style>
+</head>
+<body>
+<svg class="agua"><defs>
+  <filter id="onda" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".004 .045" numOctaves="5" seed="11"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .55  0 0 0 0 .68  2.6 0 0 0 -1.15"/></filter>
+  <filter id="grao" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 -.4"/></filter></defs>
+  <g transform="rotate(-7 540 675)"><rect x="-150" y="-150" width="1380" height="1650" filter="url(#onda)" opacity=".6"/></g>
+  <rect width="1080" height="1350" filter="url(#grao)" opacity=".22"/></svg>
+<div class="veu"></div>
+<div class="abs nota" style="left:118px;top:104px">DD.MM.AAAA</div>
+<svg class="recorte" style="left:110px;top:215px;width:270px" viewBox="-100 -100 200 200"><defs><radialGradient id="g"><stop offset=".2" stop-color="#111"/><stop offset=".55" stop-color="#333"/><stop offset="1" stop-color="#ddd"/></radialGradient></defs><path id="astro" fill="url(#g)" stroke="#ccc" stroke-width="2" stroke-linejoin="round" d="M0-98 14-38 62-74 40-22 97-14 42 12 72 62 20 40 4 98-14 42-62 72-40 18-97 20-44-12-76-56-22-36Z"/><g fill="none" stroke="#eee"><circle r="8"/><circle r="16"/><circle r="25"/></g><circle r="4" fill="#fff"/></svg>
+<svg class="recorte" style="left:600px;top:215px;width:180px" viewBox="0 0 100 100"><path fill="#777" d="M0 0h100v100H0z"/><path fill="#ddd" d="M5 50Q50 5 95 50Q50 95 5 50"/><circle cx="50" cy="50" r="21" fill="#333"/><circle cx="50" cy="50" r="9" fill="#000"/><circle cx="57" cy="43" r="4" fill="#fff"/></svg>
+<div class="abs mao" style="left:0;right:0;top:600px;text-align:center;font-size:84px;line-height:1.1">o título da capa:<br>uma <span class="risco">promessa<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M8 5Q100 1 198 6Q90 7 2 14Q90 9 186 13"/></svg></span></div>
+<svg class="recorte" style="left:108px;top:1060px;width:182px" viewBox="0 0 100 100"><path fill="#888" d="M0 0h100v45H0z"/><path fill="#1a1a1a" d="M0 45h100v55H0z"/><path fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" d="M50 50q6-6 8 2t-10 10-18-10 16-20 28 16-20 30-38-20 24-42 48 28-22 40"/></svg>
+<svg class="recorte" style="left:770px;top:850px;width:250px;rotate:14deg" viewBox="-100 -100 200 200"><use href="#astro"/><g fill="none" stroke="#eee"><circle r="8"/><circle r="16"/><circle r="25"/></g><circle r="4" fill="#fff"/></svg>
+<div class="abs nota" style="right:108px;top:1214px">@seuperfil</div>
+</body>
+</html>

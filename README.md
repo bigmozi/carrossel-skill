@@ -51,9 +51,9 @@ Depois, no seu projeto: peça um carrossel ("faz um carrossel sobre ...") ou rod
 ```
 skills/carrossel/
   SKILL.md                 o workflow
-  references/              onboarding, roteiro, visual, image gen, entrega
+  references/              onboarding, roteiro, visual, estilos, image gen, entrega
   scripts/                 render 2x, slider, galeria, setup
-  templates/               projeto inicial e slide base
+  templates/               projeto inicial, slide base e estilos
 exemplos/oratry/           exemplo real: o mesmo carrossel sem e com a skill
 ```
 

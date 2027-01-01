@@ -30,7 +30,7 @@ Siga `references/roteiro.md`. Entregue **só texto**: um bloco por slide, de 4 a
 
 ## 3. Visual
 
-Siga `references/visual.md`. Resumo:
+Siga `references/visual.md`. Se o usuário pedir um estilo salvo (ex.: diagrama-sobreposto, caderno-noturno) ou mandar um post para usar ou salvar como estilo, leia também `references/estilos/README.md`. Resumo:
 - Parta das peças aprovadas na galeria, não de um layout novo a cada vez.
 - Use `templates/slide-base.html` como esqueleto. Ele não lê o `marca.json`: troque à mão os tokens do `:root`, o `<link>` da fonte e o nome da marca pelos valores de `marca.json`.
 - Um foco por slide. Assets grandes, integrados à composição. Prints reais quando falar de produto.

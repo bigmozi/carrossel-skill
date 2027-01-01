@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- Estilo caderno-noturno, CONTEÚDO. Regras em references/estilos/caderno-noturno.md. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;1,400&family=Waiting+for+the+Sunrise&display=block">
+<style>
+:root{--fundo:#16263B; --claro:#F8F9FA; --margem:108px}
+*{box-sizing:border-box}
+html,body{width:1080px;height:1350px;margin:0;overflow:hidden}
+body{position:relative;background:var(--fundo);color:var(--claro);font-family:Inter,sans-serif;font-size:34px;line-height:1.4}
+/* Fundo: o MESMO em todos os slides. Com foto própria, apague o <svg class="agua"> e use .foto. */
+.agua,.foto,.veu{position:absolute;inset:0;width:1080px;height:1350px}
+.foto{object-fit:cover}
+.veu{background:linear-gradient(#16263b66,#16263b22 50%,#0b162699)}
+.mao{font-family:'Waiting for the Sunrise',cursive;font-size:56px;line-height:1.2;-webkit-text-stroke:.6px}
+.nota{font-style:italic;font-size:24px}
+.abs{position:absolute}
+.risco{position:relative;display:inline-block}
+.risco svg{position:absolute;left:-2%;top:88%;width:106%;height:22px;fill:none;stroke:var(--claro);stroke-width:2.5;stroke-linecap:round;overflow:visible}
+/* Recortes: sempre preto e branco. */
+.recorte{position:absolute;filter:grayscale(1) contrast(1.15)}
+</style>
+</head>
+<body>
+<svg class="agua"><defs>
+  <filter id="onda" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".004 .045" numOctaves="5" seed="11"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .55  0 0 0 0 .68  2.6 0 0 0 -1.15"/></filter>
+  <filter id="grao" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 -.4"/></filter></defs>
+  <g transform="rotate(-7 540 675)"><rect x="-150" y="-150" width="1380" height="1650" filter="url(#onda)" opacity=".6"/></g>
+  <rect width="1080" height="1350" filter="url(#grao)" opacity=".22"/></svg>
+<div class="veu"></div>
+<div class="abs nota" style="right:108px;top:78px">@seuperfil</div>
+<div class="abs mao" style="left:108px;top:170px;font-size:68px"><span class="risco">O conceito:<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M8 5Q100 1 198 6Q90 7 2 14Q90 9 186 13"/></svg></span></div>
+<p class="abs" style="left:108px;top:285px;width:520px;margin:0"><i>em uma frase,</i> a explicação em letra limpa. Aqui quem manda é a leitura.</p>
+<!-- Imagem do slide: uma só, grande, podendo sangrar pela borda. -->
+<svg class="recorte" style="right:0;top:210px;width:380px" viewBox="0 0 100 110"><path fill="#111" d="M0 0h100v110H0z"/><g fill="none" stroke="#ddd" stroke-width=".8"><ellipse cx="50" cy="55" rx="42" ry="15"/><ellipse cx="50" cy="55" rx="42" ry="15" transform="rotate(60 50 55)"/><ellipse cx="50" cy="55" rx="42" ry="15" transform="rotate(120 50 55)"/></g><circle cx="50" cy="55" r="5" fill="#fff"/></svg>
+<div class="abs nota" style="right:108px;top:640px">legenda da imagem</div>
+<div class="abs mao" style="left:108px;top:740px;width:800px">o comentário pessoal vem à mão, como anotação na margem do caderno</div>
+<p class="abs" style="left:108px;top:925px;width:800px;margin:0">E uma última linha em letra limpa, ligando o conceito à vida de quem lê.</p>
+<div class="abs mao" style="left:0;right:0;top:1120px;text-align:center">e o que isso muda??</div>
+<svg class="abs" style="left:430px;top:1205px" width="240" height="40" fill="none" stroke="#F8F9FA" stroke-width="4" stroke-linecap="round"><path d="M4 22Q110 14 232 20M208 6 234 20 210 34"/></svg>
+</body>
+</html>
