@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo&display=block">
+<style>
+:root{--azul:#1C3FF0; --vermelho:#CE1620; --papel:#E4E6F9; --margem:42px}
+*{box-sizing:border-box}
+html,body{width:1080px;height:1080px;margin:0;overflow:hidden}
+body{position:relative;background:var(--papel);font-family:Arimo,Arial,sans-serif;color:var(--azul)}
+.graos,.diagrama{position:absolute;inset:0;width:1080px;height:1080px}
+.texto{position:absolute;inset:16px var(--margem) auto;font-size:60px;line-height:69px;filter:url(#xerox)}
+.l{display:flex;gap:.28em;margin-left:var(--x,0);white-space:nowrap}
+.j{justify-content:space-between}
+.titulo{text-transform:uppercase;color:var(--papel);margin-bottom:54px}
+.titulo span,.codigo{background:var(--azul);padding:0 9px;margin:0 -9px;height:70px}
+.titulo .l{gap:0}.titulo .j{gap:.28em}
+.vazio{height:69px}
+.codigo{position:absolute;left:24px;bottom:24px;margin:0;font-size:60px;line-height:70px;color:var(--papel);filter:url(#xerox)}
+/* Diagrama por cima do texto, multiplicado: onde cruza o azul, escurece. */
+.diagrama{mix-blend-mode:multiply;filter:url(#xerox);fill:none;stroke:var(--vermelho);stroke-width:4}
+.diagrama text{fill:var(--vermelho);stroke:none;font:700 29px Arimo,Arial}
+.diagrama .cheio{fill:url(#reticula)}
+.diagrama .seta{marker-end:url(#ponta)}
+</style>
+</head>
+<body data-size="1080x1080">
+<svg class="graos">
+  <defs>
+    <filter id="poeira" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="10"/><feColorMatrix values="0 0 0 0 .13  0 0 0 0 .22  0 0 0 0 .72  0 0 0 -13 3.6"/></filter>
+    <filter id="mancha" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".006 .0015" numOctaves="2" seed="15" result="m"/><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="2"/><feComposite in2="m" operator="arithmetic" k1="2.2"/><feColorMatrix values="0 0 0 0 .3  0 0 0 0 .38  0 0 0 0 .85  0 0 0 9 -6.1"/></filter>
+    <filter id="xerox" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency=".45" numOctaves="1" seed="3" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="5"/></filter>
+    <pattern id="reticula" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3" cy="3" r="1.9" fill="#CE1620"/></pattern>
+    <marker id="ponta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 10 5 0 9Z" fill="#CE1620" stroke="none"/></marker>
+  </defs>
+  <rect width="1080" height="1080" filter="url(#poeira)"/>
+  <rect width="1080" height="1080" filter="url(#mancha)" opacity=".7"/>
+  <g stroke="#2A3FB0" stroke-width="1.5" fill="none" opacity=".6" transform="rotate(100 540 540)"><path d="M60 420q40 60 78 74M880 560l70-26M300 830q60 30 90 22M985 260l14 26M150 930l40-52"/></g>
+</svg>
+
+<div class="texto">
+<div class="titulo">
+<div class="l" style="--x:160px"><span>Confiança</span></div>
+<div class="l j" style="--x:330px"><span>é</span><span>memória</span></div>
+</div>
+<div class="l j"><span>Cada</span><span>passo</span><span>que</span><span>você</span><span>dá</span></div>
+<div class="l" style="--x:330px">vira prova.</div>
+<div class="vazio"></div>
+<div class="l j" style="--x:160px"><span>Junte</span><span>provas</span></div>
+<div class="l" style="--x:160px">pequenas.</div>
+<div class="vazio"></div>
+<div class="l j" style="--x:330px"><span>Um</span><span>dia</span><span>elas</span><span>falam</span></div>
+<div class="l">mais alto que o medo.</div>
+</div>
+
+<svg class="diagrama" viewBox="0 0 1080 1080">
+<path class="seta" d="M90 1010V300"/><path class="seta" d="M90 1010H1050"/><path stroke-dasharray="16 12" d="M90 800H1040"/><path d="M130 1010V970H210V1010"/><path class="cheio" d="M130 1010V970H210V1010Z"/><path d="M255 1010V930H335V1010"/><path class="cheio" d="M255 1010V930H335V1010Z"/><path d="M380 1010V880H460V1010"/><path class="cheio" d="M380 1010V880H460V1010Z"/><path d="M505 1010V810H585V1010"/><path class="cheio" d="M505 1010V820H585V1010Z"/><path d="M630 1010V710H710V1010"/><path class="cheio" d="M630 1010V820H710V1010Z"/><path d="M755 1010V570H835V1010"/><path class="cheio" d="M755 1010V820H835V1010Z"/><path d="M880 1010V370H960V1010"/><path class="cheio" d="M880 1010V820H960V1010Z"/><path d="M170 960 295 920 420 870 545 800 670 700 795 560 920 360"/><text x="110" y="838">medo</text><text x="110" y="1052">provas</text><text x="930" y="1052">tempo</text>
+</svg>
+</body>
+</html>

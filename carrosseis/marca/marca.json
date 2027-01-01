@@ -1,0 +1,23 @@
+{
+  "nome": "Meus carrosséis",
+  "tagline": "",
+  "cores": {
+    "primaria": "#1C3FF0",
+    "texto": "#1C3FF0",
+    "texto-suave": "#4A5FC8",
+    "fundo": "#E4E6F9",
+    "fundo-profundo": "#C9CFF5",
+    "apoio": [
+      "#CE1620"
+    ]
+  },
+  "fonte": {
+    "familia": "Arimo",
+    "arquivos": {},
+    "css": ""
+  },
+  "logo": "",
+  "plataformas": [
+    "Instagram"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "updatedAt": "2027-01-01",
+  "carousels": [
+    {
+      "id": "acreditar-e-mover",
+      "title": "Você não precisa acreditar primeiro",
+      "description": "Acreditar em si mesmo e mover mudanças",
+      "createdAt": "2027-01-01",
+      "slideCount": 7,
+      "status": "Em revisão · não publicado",
+      "cover": "acreditar-e-mover/v1/slide-01.png",
+      "viewer": "acreditar-e-mover/v1/ver-carrossel.html",
+      "versions": [
+        {
+          "label": "v1 · diagrama sobreposto",
+          "href": "acreditar-e-mover/v1/ver-carrossel.html"
+        }
+      ],
+      "caption": "Passei a desconfiar da frase \"primeiro acredite em você\". E se for o contrário? A gente se move e a crença vem atrás. Me conta: qual passo pequeno você vai dar essa semana?",
+      "hashtags": [],
+      "platforms": [
+        "Instagram"
+      ]
+    }
+  ]
+}

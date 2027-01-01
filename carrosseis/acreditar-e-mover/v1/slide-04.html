@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo&display=block">
+<style>
+:root{--azul:#1C3FF0; --vermelho:#CE1620; --papel:#E4E6F9; --margem:42px}
+*{box-sizing:border-box}
+html,body{width:1080px;height:1080px;margin:0;overflow:hidden}
+body{position:relative;background:var(--papel);font-family:Arimo,Arial,sans-serif;color:var(--azul)}
+.graos,.diagrama{position:absolute;inset:0;width:1080px;height:1080px}
+.texto{position:absolute;inset:16px var(--margem) auto;font-size:60px;line-height:69px;filter:url(#xerox)}
+.l{display:flex;gap:.28em;margin-left:var(--x,0);white-space:nowrap}
+.j{justify-content:space-between}
+.titulo{text-transform:uppercase;color:var(--papel);margin-bottom:54px}
+.titulo span,.codigo{background:var(--azul);padding:0 9px;margin:0 -9px;height:70px}
+.titulo .l{gap:0}.titulo .j{gap:.28em}
+.vazio{height:69px}
+.codigo{position:absolute;left:24px;bottom:24px;margin:0;font-size:60px;line-height:70px;color:var(--papel);filter:url(#xerox)}
+/* Diagrama por cima do texto, multiplicado: onde cruza o azul, escurece. */
+.diagrama{mix-blend-mode:multiply;filter:url(#xerox);fill:none;stroke:var(--vermelho);stroke-width:4}
+.diagrama text{fill:var(--vermelho);stroke:none;font:700 29px Arimo,Arial}
+.diagrama .cheio{fill:url(#reticula)}
+.diagrama .seta{marker-end:url(#ponta)}
+</style>
+</head>
+<body data-size="1080x1080">
+<svg class="graos">
+  <defs>
+    <filter id="poeira" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="11"/><feColorMatrix values="0 0 0 0 .13  0 0 0 0 .22  0 0 0 0 .72  0 0 0 -13 3.6"/></filter>
+    <filter id="mancha" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".006 .0015" numOctaves="2" seed="21" result="m"/><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="2"/><feComposite in2="m" operator="arithmetic" k1="2.2"/><feColorMatrix values="0 0 0 0 .3  0 0 0 0 .38  0 0 0 0 .85  0 0 0 9 -6.1"/></filter>
+    <filter id="xerox" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency=".45" numOctaves="1" seed="3" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="5"/></filter>
+    <pattern id="reticula" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3" cy="3" r="1.9" fill="#CE1620"/></pattern>
+    <marker id="ponta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 10 5 0 9Z" fill="#CE1620" stroke="none"/></marker>
+  </defs>
+  <rect width="1080" height="1080" filter="url(#poeira)"/>
+  <rect width="1080" height="1080" filter="url(#mancha)" opacity=".7"/>
+  <g stroke="#2A3FB0" stroke-width="1.5" fill="none" opacity=".6" transform="rotate(150 540 540)"><path d="M60 420q40 60 78 74M880 560l70-26M300 830q60 30 90 22M985 260l14 26M150 930l40-52"/></g>
+</svg>
+
+<div class="texto">
+<div class="titulo">
+<div class="l"><span>Pequeno</span></div>
+<div class="l j" style="--x:330px"><span>também</span><span>move</span></div>
+</div>
+<div class="l j" style="--x:330px"><span>Uma</span><span>conversa.</span></div>
+<div class="l">Um não.</div>
+<div class="l j" style="--x:160px"><span>Um</span><span>rascunho</span><span>feio.</span></div>
+<div class="vazio"></div>
+<div class="l j" style="--x:330px"><span>A</span><span>mudança</span><span>não</span><span>mede</span></div>
+<div class="l">o tamanho do passo.</div>
+<div class="vazio"></div>
+<div class="l j" style="--x:330px"><span>Ela</span><span>mede</span></div>
+<div class="l" style="--x:330px">a direção.</div>
+</div>
+
+<svg class="diagrama" viewBox="0 0 1080 1080">
+<path d="M40 1012 1050 847M40 1024 1050 859"/><path class="cheio" d="M790 900 720 1040H860Z"/><path d="M640 1040H1000"/><circle cx="890" cy="650" r="218"/><circle cx="890" cy="650" r="200"/><path d="M672 650H1108M890 432V868"/><circle class="cheio" cx="85" cy="976" r="28"/><path class="seta" d="M85 850V940"/><path class="seta" d="M1062 400V250"/><text x="50" y="838">passo</text><text x="890" y="1000">mudança</text><text x="570" y="1000">apoio</text>
+</svg>
+</body>
+</html>
