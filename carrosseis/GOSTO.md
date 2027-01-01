@@ -15,6 +15,7 @@ Ler antes de criar qualquer peça. Atualizar na mesma rodada em que houver aprov
 ### Sempre
 
 ### Funciona
+- Estilo diagrama-sobreposto em vermelho, branco e preto ("amei", acreditar-e-mover v2).
 
 ## Diário
 
@@ -22,3 +23,4 @@ Ler antes de criar qualquer peça. Atualizar na mesma rodada em que houver aprov
 |---|---|---|---|---|
 | 2027-01-01 | acreditar-e-mover | Roteiro | Aprovado com a capa A, estilo diagrama-sobreposto | v1 desenhada, visual em revisão |
 | 2027-01-01 | acreditar-e-mover | Cores | Gostou da v1 ("show") e pediu teste em vermelho, branco e preto | v2, só as cores mudaram |
+| 2027-01-01 | acreditar-e-mover | Peça toda | Aprovou a v2 ("show, amei") | v2 é a final |

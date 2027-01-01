@@ -7,9 +7,9 @@
       "description": "Acreditar em si mesmo e mover mudanças",
       "createdAt": "2027-01-01",
       "slideCount": 7,
-      "status": "Em revisão · não publicado",
-      "cover": "acreditar-e-mover/v1/slide-01.png",
-      "viewer": "acreditar-e-mover/v1/ver-carrossel.html",
+      "status": "Aprovado (v2) · não publicado",
+      "cover": "acreditar-e-mover/v2/slide-01.png",
+      "viewer": "acreditar-e-mover/v2/ver-carrossel.html",
       "versions": [
         {
           "label": "v1 · diagrama sobreposto",
